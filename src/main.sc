@@ -10,12 +10,12 @@ theme: /main
     state: /Date
         intent!: /date
         script:
-            utils.getDate()
+            getDate()
 
     state: /Week Day
         intent!: /weekday
         script:
-            utils.getWeekDay()
+            getWeekDay()
 
     state: NoMatch
         event!: noMatch
