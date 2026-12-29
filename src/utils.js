@@ -7,6 +7,6 @@ function getDate() {
 }
 
 function getWeekDay() {
-    var days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    var days = ['Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота', 'Воскресенье'];
     return days[new Date().getUTCDay()];
 }
