@@ -10,12 +10,14 @@ theme: /main
     state: /Date
         intent!: /date
         script:
-            getDate()
+            $temp.date = getDate();
+        a: Сегодня {{$temp.date}}
 
     state: /Week Day
         intent!: /weekday
         script:
-            getWeekDay()
+            $temp.weekDay = getWeekDay();
+        a: Сегодня {{$temp.weekDay}}
 
     state: NoMatch
         event!: noMatch
