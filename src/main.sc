@@ -1,23 +1,19 @@
 require: slotfilling/slotFilling.sc
   module = sys.zb-common
-theme: /
+theme: /main
 
     state: Start
         q!: $regex</start>
         a: Начнём.
 
-    state: Hello
-        intent!: /привет
-        a: Привет привет
+    state: /Date
+        intent!: /date
+        js: getDate()
 
-    state: Bye
-        intent!: /пока
-        a: Пока пока
+    state: /Week Day
+        intent!: /weekday
+        js: getWeekDay()
 
     state: NoMatch
         event!: noMatch
-        a: Я не понял. Вы сказали: {{$request.query}}
-
-    state: Match
-        event!: match
-        a: {{$context.intent.answer}}
+        a: Извините, я не распознал ваш запрос. Я могу назвать текущую дату и день недели.
