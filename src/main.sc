@@ -11,13 +11,13 @@ theme: /main
         intent!: /date
         script:
             $temp.date = getDate();
-        a: Сегодня {{$temp.date}}
+        a: {{$temp.date}}
 
     state: /Week Day
         intent!: /weekday
         script:
             $temp.weekDay = getWeekDay();
-        a: Сегодня {{$temp.weekDay}}
+        a: {{$temp.weekDay}}
 
     state: NoMatch
         event!: noMatch
